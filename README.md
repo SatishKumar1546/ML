@@ -1,9 +1,9 @@
 # ML projects
  Agentic AI Projects focusing on autonomous decision-making, tool integration, and multi-agent coordination.
 
-.ResearchAgent: A multi-agent system built using the CrewAI framework to automate the writing of research articles. It coordinates three specialized agents: a Content Planner, a Content Writer, and a Content Editor.
+.ResearchAgent: A multi-agent system built using the CrewAI framework to automate the writing of research articles. It coordinates three specialized agents: a Content Planner, a Content Writer, and an Editor to produce comprehensive research articles on complex topics.
 
-.Job Application Assistant: An automated recruitment assistant that extracts key details from resumes, CVs, and user inputs to generate a final applicant profile report available for download. Includes an employer management actions dashboard.
+.Job Application Assistant: An automated recruitment assistant that extracts key details from resumes, CVs, and user inputs to generate a final applicant profile report available for download. Includes resume parsing and profile compilation features.
 
 .NLP & LLMsImplementations involving Natural Language Processing and Transformer models.
 
