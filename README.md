@@ -1,23 +1,31 @@
 # Machine Learning Projects
 
-A collection of practical machine-learning and AI projects, from classical data science to deep learning and agentic applications.
+A collection of machine-learning experiments and small applications, from classical data analysis to deep learning and local LLM workflows.
 
-## Featured project
+## Applications
 
-### [Handwritten Digit Classifier](./cnn-digit-classifier/)
+- [Handwritten Digit Classifier](./cnn-digit-classifier/README.md) — Train and run a CNN that classifies uploaded handwritten digits.
+- [Job Application Assistant](./Project/agent/README.md) — Extract candidate details with a Streamlit app and a local Ollama model.
+- [Research Agent](./researchagent/README.md) — Explore a CrewAI workflow for planning, writing, and editing research articles.
 
-Classify a handwritten digit from an uploaded image with a convolutional neural network trained on MNIST. The project includes an end-to-end training and evaluation script, automatic image normalization for light or dark backgrounds, and a clean Streamlit demo that displays the prediction and confidence.
+## Notebook experiments
 
-**Quick start:** Install [`cnn-digit-classifier/requirements.txt`](./cnn-digit-classifier/requirements.txt), then run `streamlit run app.py` inside the project folder. A pretrained model is included; the [project guide](./cnn-digit-classifier/README.md) also explains how to retrain and evaluate it.
+| Notebook | Topic |
+| --- | --- |
+| [Boruta feature selection](./notebooks/classical/boruta-feature-selection.ipynb) | Feature selection with Boruta |
+| [K-means clustering](./notebooks/classical/k-means-clustering.ipynb) | Unsupervised clustering |
+| [Handwritten digit CNN](./notebooks/deep-learning/handwritten-digit-cnn.ipynb) | CNN experiment using MNIST |
+| [RNN text generation](./notebooks/deep-learning/text-generation-rnn.ipynb) | Character-level text generation |
 
-## More projects
+Some experiment notebooks use local dataset or text-file paths. Update those paths for your environment before running the affected cells.
 
-- **Research Agent** — A CrewAI multi-agent workflow for planning, writing, and editing research articles.
-- **Job Application Assistant** — Resume parsing and applicant-profile generation.
-- **Text Generation with RNN** — Next-token generation trained on Hindi poetry.
-- **Boruta Feature Selection** — Feature selection and data-analysis experiments.
-- **K-Means Clustering** — Unsupervised data grouping.
+## Repository layout
 
----
-
-Created by **Satish Kumar**.
+```text
+Project/agent/          Job Application Assistant
+cnn-digit-classifier/   Handwritten Digit Classifier
+notebooks/
+  classical/            Feature selection and clustering
+  deep-learning/        CNN and RNN experiments
+researchagent/          CrewAI research workflow
+```

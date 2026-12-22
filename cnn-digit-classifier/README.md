@@ -69,4 +69,4 @@ The app loads `models/digit_classifier.keras` by default. A custom output path w
 | `requirements.txt` | Python dependencies. |
 | `models/digit_classifier.keras` | Pretrained model used by the app. |
 
-The original experiment is available in [`../cnn_digit_classification-checkpoint.ipynb`](../cnn_digit_classification-checkpoint.ipynb).
+The original experiment is available in [`../notebooks/deep-learning/handwritten-digit-cnn.ipynb`](../notebooks/deep-learning/handwritten-digit-cnn.ipynb).
